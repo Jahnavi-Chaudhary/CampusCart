@@ -1,0 +1,1 @@
+Buy, sell, rent and lend college items inside the university.

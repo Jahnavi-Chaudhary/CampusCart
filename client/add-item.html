@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Add Item</title>
+  </head>
+  <body>
+    <h1>Add an item</h1>
+    <form>
+      <label for="name">Item name</label><br>
+      <input type="text" id="name" required><br><br>
+    
+      <label for="type">Type</label><br>
+      <select id="type">
+        <option>Sell</option>
+        <option>Rent</option>
+        <option>Lend</option>
+      </select><br><br>
+    
+      <label for="price">Price (₹, use 0 for lending)</label><br>
+      <input type="number" id="price" min="0" required><br><br>
+    
+      <label for="description">Description</label><br>
+      <textarea id="description" rows="4"></textarea><br><br>
+    
+      <button type="submit">Post item</button>
+    </form>
+    
+    <a href="index.html">Back to home</a>
+  </body>
+</html>

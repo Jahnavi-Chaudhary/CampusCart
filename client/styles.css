@@ -33,3 +33,7 @@ footer {
   margin-bottom: 16px;
   max-width: 220px;
 }
+
+.card-list {
+  display: flex;
+}

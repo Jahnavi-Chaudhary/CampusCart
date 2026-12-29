@@ -1,7 +1,7 @@
 body{
   font-family :Arial, Helvetica, sans-serif;
   background-color:#b2cdacf2;    
-  color :#8ea7cc00;
+  color :#222;
   margin : 0;
 }
 header {
@@ -30,10 +30,49 @@ footer {
   border: 1px solid #ddd; 
   border-radius: 8px; 
   padding: 16px; 
-  margin-bottom: 16px;
-  max-width: 220px;
+  
+  width: 220px;
 }
 
 .card-list {
   display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+
+
+
+form {
+  max-width: 400px; 
+  margin: 0 auto;  /* equal space on both sides */
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;      
+  box-sizing: border-box; 
+}
+
+input[type="checkbox"], input[type="radio"] {
+  width: auto;  
+}
+
+button {
+  background-color: #186a40;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+@media (max-width: 600px) {
+  .card {
+    width: 100%;
+    box-sizing: border-box;
+  }
 }

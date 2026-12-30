@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="styles.css">
     <meta name="viewport" content="width=device-width, initial-scale=1">
   </head>
+  
 
   <body>
     <header>
@@ -18,35 +19,34 @@
     <main>
       <p>Buy, sell, rent and lend college items.</p>
       <h2>Items</h2>
+
       <div class= "card-list" >
         <div class="card">
         <img src="images/labcoat.jpg" alt="White lab coat" width="200">
         <h3>Lab coat</h3>
         <p>Rent: ₹50 per week</p>
-        <label><input type="radio" name="drafter" value="buy"> Buy</label>
-        <label><input type="radio" name="drafter" value="rent"> Rent</label>
+        <label><input type="radio" name="lab-coat" value="buy"> Buy</label>
+        <label><input type="radio" name="lab-coat" value="rent"> Rent</label>
         <br>
-        <button type="button">Request</button>
+        <button type="button" class="request-btn" >Request</button>
+        <p class ="message"></p>
       </div>
+
       <div class="card">
         <h3>Drafter</h3>
         <p>Buy: ₹200 | Rent: ₹30 per week</p>
         <label><input type="radio" name="drafter" value="buy"> Buy</label>
         <label><input type="radio" name="drafter" value="rent"> Rent</label>
         <br>
-        <button type="button">Request</button>
+        <button type="button" class="request-btn">Request</button>
+        <p class="message"></p>
       </div>
-      
-
-      
-      
-
 
     </main>
-
     <footer>
       <p>Made by Jahnavi</p>
     </footer>
+    <script src="script.js"></script>
 
   </body>
 </html>
